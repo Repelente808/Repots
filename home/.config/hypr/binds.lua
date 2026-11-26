@@ -41,7 +41,7 @@ hl.bind("Print", hl.dsp.exec_cmd("grimblast copy output"))
 
 hl.bind("SUPER + SHIFT" .. " + " .. "T", hl.dsp.exec_cmd("bash -c 'grim -g \"$(slurp)\" - | tesseract - - | wl-copy'"))
 
-hl.bind("SUPER" .. " + " .. "SUPER_L", hl.dsp.exec_cmd("(pkill rofi && pw-play --volume=0.2 ~/.config/swaync/roficlose.wav) || (pw-play --volume=0.2 ~/.config/swaync/rofiopen.wav & rofi -show drun -show-icons)"), { repeating = true })
+hl.bind("SUPER" .. " + " .. "SUPER_L", hl.dsp.exec_cmd("(pkill rofi && pw-play --volume=0.2 ~/.config/swaync/roficlose.wav) || (pw-play --volume=0.2 ~/.config/swaync/rofiopen.wav & rofi -show drun -show-icons)"), { release = true })
 
 hl.bind("SUPER" .. " + " .. "L", hl.dsp.exec_cmd("hyprlock"))
 
