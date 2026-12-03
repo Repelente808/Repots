@@ -129,6 +129,7 @@ display_text="<span weight='light' size='small' alpha='50%'>${player_display_nam
 # --- Launch Rofi ---
 selected_option=$(echo -e "$pre\n$toogle\n$next" | rofi -dmenu \
     -theme "$rofi_theme" \
+    -theme-str "window { location: north; anchor: north; x-offset: 0px; y-offset: 45px; }" \
     -theme-str "textbox-custom { str: \"$display_text\"; }" \
     -select "$toogle")
 
