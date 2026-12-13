@@ -37,6 +37,8 @@ hl.bind(mainMod .. " + " .. "W", hl.dsp.exec_cmd("zen-browser"))
 
 hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd('sh -c \'grim -g "$(slurp)" -t ppm - | satty -f - --early-exit --actions-on-enter save-to-clipboard,save-to-file --actions-on-right-click save-to-clipboard --copy-command wl-copy --output-filename ~/Pictures/screenshots/%y-%d:%m-%H:%M.png\''))
 
+hl.bind("SUPER + V", hl.dsp.exec_cmd("cliphist list | rofi -dmenu -display-columns 2 | cliphist decode | wl-copy"))
+
 hl.bind("Print", hl.dsp.exec_cmd("grimblast copy output"))
 
 hl.bind("SUPER + SHIFT" .. " + " .. "T", hl.dsp.exec_cmd("bash -c 'grim -g \"$(slurp)\" - | tesseract - - | wl-copy'"))
