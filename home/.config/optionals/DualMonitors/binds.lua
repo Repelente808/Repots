@@ -35,8 +35,7 @@ hl.bind(mainMod .. " + " .. "C", hl.dsp.exec_cmd("vscodium"))
 
 hl.bind(mainMod .. " + " .. "W", hl.dsp.exec_cmd("zen-browser"))
 
-hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd('sh -c \'grim -g "$(slurp)" -t ppm - | satty -f -\''))
-
+hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd('sh -c \'grim -g "$(slurp)" -t ppm - | satty -f - --early-exit --actions-on-enter save-to-clipboard,save-to-file --actions-on-right-click save-to-clipboard --copy-command wl-copy --output-filename ~/Pictures/screenshots/%y-%d:%m-%H:%M.png\''))
 hl.bind("Print", hl.dsp.exec_cmd("grimblast copy output"))
 
 hl.bind(mainMod .. " + SHIFT + T", hl.dsp.exec_cmd([[sh -c 'grim -g "$(slurp)" - | tesseract stdin stdout | wl-copy']]))
