@@ -1,0 +1,157 @@
+@import "colors.css";
+
+* {
+    font-family: "Monocraft";
+    font-weight:  Bold;
+    font-size: 14px;
+    min-height: 40px;
+    border-radius: 10px;
+}
+
+
+#custom-recorder {
+   background-color: @surface_container;
+   color: @primary_fixed_dim;
+    margin: 0 0px 0 5px;
+    border-radius: 10px;
+    padding: 0 10px 0 10px;
+   min-width: 40px;
+}
+#tray {
+    background-color: @primary;
+    color: @inverse_on_surface;
+    margin: 0 0px 5 0px;
+    padding: 0 10px;
+    border-radius: 10px;
+}
+#window {
+    background-color: @background;
+    color: @color2;
+    margin: 0 5px 0 0px;
+    padding: 0 10px;
+    min-width: 40px;
+}
+window#waybar.empty #window {
+    background-color: transparent;
+    color: transparent;
+}
+#custom-backlight-desktop,
+#custom-swaync {
+    background-color: @surface_container;	
+    font-size: 14px;
+    padding: 0 10px;
+    margin: 0 0px 0 5px;
+    color: @secondary_fixed_dim;
+}
+
+#custom-swaync.notification {
+    color: @tertiary_fixed_dim;
+}
+
+#custom-power {
+    background-color: @surface_container;
+    color: @primary_fixed_dim;
+    margin: 0 0px 0 5px;
+    padding: 0 15px 0 15px;
+}
+
+#mpris {
+    background-color: @primary;
+    padding: 0 16;
+    color: @inverse_on_surface;
+    margin: 0 5px 0 5px;
+    border-radius: 10px;
+    font-size: 14px;
+}
+mpris#waybar.empty #mpris {
+    background-color: transparent;
+    color: transparent;
+}
+window#waybar {
+    background-color: transparent;
+    color: @background;
+    padding: 5 0px;
+    margin: 0 0px 0 0px;
+    min-height: 40px;
+}
+#workspaces button.active {
+    all: unset;
+    background: linear-gradient(45deg,
+                    alpha(@primary_fixed_dim, 0.7),
+                    alpha(@secondary_fixed_dim, 0.5),
+                    alpha(@tertiary_fixed_dim, 0.3));
+    color: @secondary_fixed_dim;
+    padding: 5 5px;
+    margin: 5 0px 5 0px;
+    border-radius: 11px;
+    min-width: 40px;
+    transition: background 0.25s ease, color 0.25s ease;
+}
+tooltip {
+    background: @surface_container;
+    border: 1px solid @primary_fixed_dim;
+    border-radius: 15px;
+}
+
+tooltip label {
+    padding: 10px;
+}	
+#workspaces button {
+    color: @secondary_fixed_dim;
+    margin: 5px 5px;
+    padding: 0 5px;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+#workspaces {
+    background-color: @surface_container;
+    padding: 0 5px;
+    border-radius: 11px;
+    margin: 5px 5px;
+}
+
+.modules-left {
+    margin-left: 0px;    
+}
+
+.modules-right {
+    margin-right: 0px;    
+}
+#custom-backlight-desktop,
+#custom-swaync, 
+#battery,
+#pulseaudio,
+#backlight,
+#network,
+#custom-power{
+    color: @primary_fixed_dim;
+    background-color: @surface_container;
+    margin: 5px 0px;
+    border-radius: 11;
+    padding: 0 15px 0 15px;
+    border: 0px solid @color10;
+}
+
+#backlight,
+#clock {
+    background-color: @surface_container;
+    color: @primary_fixed_dim;
+    font-size: 14px;
+    border-radius: 10px;
+    margin: 5px 0px;
+    padding: 0 15px 0 15px;
+}
+
+#network {
+    color: @secondary_fixed_dim;
+}
+
+#pulseaudio {
+    color: @tertiary_fixed_dim;
+}
+
+#backlight {
+    color: @primary_fixed_dim;
+}
+
+
