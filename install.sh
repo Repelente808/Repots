@@ -211,6 +211,5 @@ sudo rm -rf /var/cache/pacman/pkg/
 sudo mkdir -p /var/cache/pacman/pkg/
 rm -rf ~/.cache/yay/
 echo "Instalation done!"
-echo "Now the system will reboot, just login again! (it is to make sure everything will work)"
+echo "Please, reboot your system to make everything work properly, if it dont work, probably some package failed to download, just try running the script again after some minutes"
 sleep 8
-reboot
