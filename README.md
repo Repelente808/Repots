@@ -5,9 +5,9 @@
 
 The Repo for my Hyprland/Mango dots, includes an script to automatically install everything!
 
-This dots isn't fully my creation, i grab a bunch of code of people and changed to apply pywal (yeah like a material you based on your wallpaper) and adjusted to my likings, the codes i remember ill put in the end with some links.
+This dots isn't fully my creation, i grab a bunch of code of people and changed to apply matugen (yeah like a material you based on your wallpaper) and adjusted to my likings, the codes i remember ill put in the end with some links.
 
-Only avaiable for Arch-based distros using hyprland, can be installed in other distros, but youll need to download manually each app.
+Only avaiable for Arch-based distros using hyprland/Mango, can be installed in other distros, but you'll need to download manually each app.
 
 there's a preview tab with more images of the desktop, take a look! 
 
@@ -15,11 +15,10 @@ btw, sorry for the long preview video, i'm a bit slow and dont know well how to 
 
 # Instalation
 
-Just put these commands in terminal and go clicking enter, there's a prompt to change to pipewire pulse, if you want or not, just follow what is on the screen
+Just put these commands in terminal and go clicking enter.
 
 In the recent update, i added some questions during the instalation, read and select what do you desire!
 
-if you are on nvidia, install drivers first, if you dont do it, it will give you multiple errors!!
 ```
 git clone https://github.com/Repelente808/Repots.git /tmp/Repots
 
@@ -27,11 +26,9 @@ cd /tmp/Repots
 
 ./install.sh
 ```
-(yeah, it does everything)
+(yeah, it does everything, the content of it can be read in the main page of the git)
 
-take a look at nwg-monitors to set your system highest refresh rate!
-
-Remember to do a reboot to don't get into any problems, if it dont work something, try another reboot.
+take a look at nwg-monitors to set your system highest refresh rate! 
 
 To configure your keyboard layout take a look here ```~/.config/hypr/input.lua```
 
@@ -100,13 +97,16 @@ Two Rofi Styles to select and a button to change SwayNC location
 - Open SwayNC - ```Super``` + ```N```
 - Open Grim (Take a screenshot of some part of the screen) - ```Super``` + ```Shift``` + ```S```
 - OCR - ```Super``` + ```Shift``` +```T```
-- Change Workspace - ```Super``` + ```#``` (# means any number)
+- Change Workspace - ```Super``` + ```#```
 - Put Window in another Workspace - ```Super``` + ```Alt``` + ```#```
 - Split Windows - ```Super``` + ```J```
 - Close Window - ```Super``` + ```Q```
 - Make window fly - ```Super``` + ```Space```
 - Fullscreen ```Super``` + ```F```
 - Reload Waybar ```Super``` + ```CTRL``` + ```R```
+- Clipboard History ```Super``` + ```V```
+
+(# means any number)
 
 Feel free to change it in ```~/.config/hypr/binds.lua```
 </details>
