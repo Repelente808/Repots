@@ -84,6 +84,7 @@ PACKETS_AUR=$(cat <<EOF | awk '$1 !~ /^#/ {print $1}'
     grimblast-git
     hyprlax-bin
     matugen-bin
+    wttrbar-bin
     wlogout
     bibata-cursor-theme-bin
     ttf-google-sans
