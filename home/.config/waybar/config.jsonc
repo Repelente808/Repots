@@ -1,24 +1,12 @@
 {
   "layer": "top",
   "position": "top",
-    "margin-top": 0,
-    "margin-left": 0,
-    "margin-right": 0,
-    "height": 20,
-  "modules-left": ["custom/archicon", "clock","mpris","custom/recorder"],
-  "modules-center": ["ext/workspaces"],
-  "modules-right": ["tray", "custom/backlight-desktop","backlight", "pulseaudio#microphone", "pulseaudio", "battery", "network","custom/swaync", "custom/power"],
-"custom/archicon": {
-    "format": "",
-    "tooltip": false
-},
-"custom/recorder": {
-    "format": "",
-    "return-type": "json",
-    "interval": 1,
-    "exec": "echo '{\"class\": \"recording\"}'",
-    "exec-if": "pgrep wf-recorder",
-},
+  "margin-top": 13, 
+  "height": 20,
+  "modules-left": ["custom/weather"],
+  "modules-center": [ "clock","custom/recorder","ext/workspaces","mpris", "battery", "network","custom/swaync", "custom/power"],
+  "modules-right": ["tray"],
+
 "custom/backlight-desktop": {
     "format": "{icon}  {percentage}%",
     "format-icons": ["󰃞", "󰃟", "󰃠"],
@@ -29,14 +17,8 @@
     "interval": 15,
     "tooltip": false
 },
-
-"custom/weather": {
-    "exec": "curl -s 'https://wttr.in?format=1'",
-    "interval": 3600,
-    "tooltip": true
-},
 "custom/swaync": {
-    "format": "{} {icon}",
+    "format": "{icon}",
     "return-type": "json",
     "format-icons": {
         "notification": "<span foreground='red'><sup></sup></span>",
@@ -71,20 +53,12 @@
     "on-click": "~/.config/wlogout/wlogout.sh & pw-play --volume=0.4 ~/.config/swaync/OpenMenu.wav",
     "format": ""
 },
-
-  "custom/pacman": {
-    "format": " {}   ",
-    "interval": "once",
-    "exec": "checkupdates | wc -l",
-    "on-click": "update-system",
-    "signal": 8
-  },
-
   "battery": {
     "format": "{icon}  {capacity}%",
     "format-charging": "󰂄  {capacity}%",
     "format-icons": ["󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"]
   },
+
 "clock": {
     "format": "󰥔   {:%H:%M}",
     "tooltip-format": "<tt><big>{calendar}</big></tt>",
@@ -98,7 +72,6 @@
         }
     }
 },
-
   "pulseaudio": {
     "format": "{icon}   {volume}%",
     "format-bluetooth": "󰂱  {volume}%",
@@ -130,7 +103,7 @@
 
 "network": {
 	"format": "{ifname}",
-	"format-wifi": "{icon}  {essid}",
+	"format-wifi": "{icon}",
 	"format-ethernet": "󰌘",
 	"format-disconnected": "󰌙",
         "on-click": "~/.config/rofi/rofi-wifi-menu.sh",
@@ -144,7 +117,7 @@
 		"󰤯", "󰤟", "󰤢", "󰤥", "󰤨"
 	],
 },
-   "ext/workspaces": {
+  "ext/workspaces": {
     "format": "{icon}",
     "on-click": "activate",
     "ignore-hidden": true,
@@ -153,14 +126,17 @@
         "default": ""
     }
 },
+
   "backlight": {
     "device": "intel_backlight",
     "format": "{icon}   {percent}%",
     "format-icons": ["󰃞", "󰃟", "󰃠"]
+  },
+  "custom/weather": {
+    "format": "{}°",
+    "tooltip": true,
+    "interval": 3600,
+    "exec": "wttrbar",
+    "return-type": "json"
   }
-}
-"hyprland/window": {
-    "format": "{:^10}", "{title}",
-    "max-length": 10,
-    "separate-outputs": true
 }

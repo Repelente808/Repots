@@ -1,24 +1,15 @@
 {
   "layer": "top",
   "position": "left",
-    "margin-top": 0,
-    "margin-left": 0,
+    "margin-top": 5,
+    "margin-left": 5,
     "margin-right": 5,
-    "margin-bottom": 0,
-  "modules-left": ["clock","mpris","custom/recorder"],
+    "margin-bottom": 5,
+    
+  "modules-left": ["clock","mpris","custom/weather"],
   "modules-center": ["ext/workspaces"],
-  "modules-right": ["tray", "custom/backlight-desktop","backlight", "battery", "network","custom/swaync", "custom/power"],
-"custom/archicon": {
-    "format":"",
-    "tooltip": false
-},
-"custom/recorder": {
-    "format": "",
-    "return-type": "json",
-    "interval": 1,
-    "exec": "echo '{\"class\": \"recording\"}'",
-    "exec-if": "pgrep wf-recorder",
-},
+  "modules-right": ["tray", "custom/backlight-desktop", "battery", "network","custom/swaync", "custom/power"],
+
 "custom/backlight-desktop": {
     "format": "{icon}\n{percentage}",
     "format-icons": ["󰃞", "󰃟", "󰃠"],
@@ -28,12 +19,6 @@
     "on-scroll-down": "ddcutil setvcp 10 - 10",
     "interval": 15,
     "tooltip": false
-},
-
-"custom/weather": {
-    "exec": "curl -s 'https://wttr.in?format=1'",
-    "interval": 3600,
-    "tooltip": true
 },
 "custom/swaync": {
     "format": "{icon}",
@@ -70,15 +55,6 @@
     "on-click": "~/.config/wlogout/wlogout.sh & pw-play --volume=0.4 ~/.config/swaync/OpenMenu.wav",
     "format": "⏻"
 },
-
-  "custom/pacman": {
-    "format": " {}   ",
-    "interval": "once",
-    "exec": "checkupdates | wc -l",
-    "on-click": "update-system",
-    "signal": 8
-  },
-
   "battery": {
     "format": "{icon}  {capacity}%",
     "format-charging": "󰂄  {capacity}%",
@@ -155,12 +131,14 @@
 },
   "backlight": {
     "device": "intel_backlight",
-    "format": "{icon}  {percent}%",
+    "format": "{icon}   {percent}%",
     "format-icons": ["󰃞", "󰃟", "󰃠"]
+  },
+  "custom/weather": {
+    "format": "{}°",
+    "tooltip": true,
+    "interval": 3600,
+    "exec": "wttrbar",
+    "return-type": "json"
   }
-}
-"hyprland/window": {
-    "format": "{:^10}", "{title}",
-    "max-length": 10,
-    "separate-outputs": true
 }
