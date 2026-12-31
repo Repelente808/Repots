@@ -25,6 +25,7 @@ ROFI_CONFIG=(
     "$HOME/.config/rofi/themes/template/rounded-template.rasi"
     "$HOME/.config/rofi/variants/withoutwallpaper/rounded-template.rasi"
     "$HOME/.config/rofi/variants/withwallpaper/rounded-template.rasi"    
+    "$HOME/.config/rofi/nowplaying/nowplaying.rasi"
 )
 HYPRLOCK_CONF="$HOME/.config/hypr/hyprlock.conf"
 WLOGOUT_CSS="$HOME/.config/wlogout/style.css"
