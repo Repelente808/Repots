@@ -1,7 +1,21 @@
 #!/usr/bin/bash
 
-WALLPAPER_DIR="$HOME/Wallpapers/"
+PICTURES_DIR=$(xdg-user-dir PICTURES 2>/dev/null)
+if [ -n "$PICTURES_DIR" ] && [ -d "$PICTURES_DIR/Wallpapers" ]; then
+  WALLPAPER_DIR="$PICTURES_DIR/Wallpapers"
+elif [ -d "$HOME/Pictures/Wallpapers" ]; then
+  WALLPAPER_DIR="$HOME/Pictures/Wallpapers"
+else
+  WALLPAPER_DIR="${PICTURES_DIR:-$HOME/Pictures}/Wallpapers"
+  mkdir -p "$WALLPAPER_DIR"
+fi
+
 WALLPAPER_FILES=$(find "$WALLPAPER_DIR" -maxdepth 1 -type f \( -iname "*.jpg" -o -iname "*.jpeg" -o -iname "*.png" -o -iname "*.gif" \))
+
+if [[ -z "$WALLPAPER_FILES" ]]; then
+  notify-send "Wallpaper Selector" "No images found in $WALLPAPER_DIR" 2>/dev/null
+  exit 1
+fi
 
 CURRENT_WALLPAPER_PATH=$((awww query 2>/dev/null || swww query 2>/dev/null) | head -n 1 | awk '{print $NF}')
 CURRENT_WALLPAPER_FILE=$(basename "$CURRENT_WALLPAPER_PATH")
@@ -35,7 +49,7 @@ SELECTED_WALLPAPER_NAME=$(echo "$SELECTED_WALLPAPER" | sed 's/ (current)//')
 if [[ -n "$SELECTED_WALLPAPER_NAME" ]]; then
   pkill hyprlax
 
-  FULL_PATH=$(find "$WALLPAPER_DIR" -name "$SELECTED_WALLPAPER_NAME" -print -quit)
+  FULL_PATH="$WALLPAPER_DIR/$SELECTED_WALLPAPER_NAME"
 
   if command -v wlr-randr >/dev/null 2>&1; then
     MONITOR_LIST=$(wlr-randr | grep -E '^[^[:space:]]' | awk '{print $1}')
@@ -71,6 +85,7 @@ if [[ -n "$SELECTED_WALLPAPER_NAME" ]]; then
 
   awww img "$FULL_PATH" $OUTPUT_ARG --transition-type outer --transition-duration 1.2 --transition-fps 144 --transition-pos $(awk 'BEGIN {srand(); printf "%.2f,%.2f\n", rand(), rand()}')
 
+  mkdir -p "$HOME/.config/hypr/hyprlock_assets"
   cp "$FULL_PATH" "$HOME/.config/hypr/hyprlock_assets/current_wallpaper.jpg"
   swaync-client -R && swaync-client -rs
   cp ~/.cache/wal/cava-config ~/.config/cava/config
