@@ -9,7 +9,7 @@ configuration {
     font: "Google Sans 14";
 
     background:                  @surface-container;         /* surface-container-low> */
-    background-alt:              @surface-container;         /* surface-container */
+    background-alt:              @surface-container-high;         /* surface-container */
     foreground:                  @on-surface;         /* on-surface */
     selected:                    @primary;         /* primary */
     active:                      @bg2;
@@ -57,7 +57,7 @@ textbox-msg {
     horizontal-align:            0.5;
     vertical-align:              0.5;
     str:                         "  Now Playing";
-    font:                        "Google Sans";
+    font: "Google Sans 14";
 }
 
 middle-wrapper {
@@ -78,21 +78,11 @@ album-art {
     border-radius:               12px;
     expand:                      false;
 }
-
-album-art2 {
-    enabled:                     true;
-    width:                       200px;
-    height:                      170px;
-    background-color:            @background;
-    background-image:            url("/home/repelente808/.config/rofi/nowplaying/teto.jpg", height); //>
-    border-radius:               12px;
-    expand:                      false;
-}
 custom-text-box {
     enabled:                     true;
     expand:                      true;
     padding:                     20px;
-    background-color:            @background;
+    background-color:            @background-alt;
     border-radius:               12px;
     children:                    [ "textbox-custom" ];
 }
@@ -103,7 +93,7 @@ textbox-custom {
     vertical-align:              0.5;
     horizontal-align:            0.5;
     markup:                      true;
-    font:                        "Google Sans 14";
+    font: "Google Sans 14";
     str:                         "Loading...";
 }
 
@@ -142,5 +132,5 @@ element-text {
     cursor:                      inherit;
     vertical-align:              0.5;
     horizontal-align:            0.5;
-    font:                        "Google Sans 14";
+    font: "Google Sans 14";
 }
