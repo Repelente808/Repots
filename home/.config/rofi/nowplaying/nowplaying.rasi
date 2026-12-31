@@ -121,7 +121,7 @@ element {
 }
 
 element selected {
-    background-color:            @selected;
+    background-color:            @secondary;
     text-color:                  @background;
 }
 
