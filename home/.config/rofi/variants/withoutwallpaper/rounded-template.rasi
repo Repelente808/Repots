@@ -2,7 +2,7 @@
 /* Author: Newman Sanchez (https://github.com/newmanls) */
 
 * {
-    font:   "Google Sans 14";
+    font: "Google Sans 14";
 
     background-color:   transparent;
     text-color:         @fg0;
@@ -81,11 +81,16 @@ element normal active {
 element alternate active {
     text-color: @bg3;
 }
-
-element selected normal, element selected active {
-    background-color:   @primary-container;
+element selected.normal,
+element selected.active {
+    background-color: @primary;
 }
 
+element-text selected.normal,
+element-text selected.active {
+    background-color: inherit;
+    color: @on-primary;
+}
 element-icon {
     size:           1.4em;
     vertical-align: 0.5;
