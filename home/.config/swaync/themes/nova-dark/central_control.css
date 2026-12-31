@@ -183,7 +183,7 @@ progressbar {
 }
 
 .widget-dnd > switch {
-  background:  @surface_container_high;
+  background:  @background;
   font-size: initial;
   border-radius: 44px;
   box-shadow: none;
@@ -191,11 +191,11 @@ progressbar {
 }
 
 .widget-dnd > switch:hover {
-  background: @background;
+  background: @primary;
 }
 
 .widget-dnd > switch:checked {
-  background: @primary;
+  background: @secondary;
 }
 
 .widget-dnd > switch:checked:hover {
@@ -203,7 +203,7 @@ progressbar {
 }
 
 .widget-dnd > switch slider {
-  background: @primary_fixed;
+  background: @on_secondary;
   border-radius: 33px;
 }
 

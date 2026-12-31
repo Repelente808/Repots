@@ -18,7 +18,7 @@
   background-color: @surface_container;
   opacity: 1;
   box-shadow: 0 0 8px 0 rgba(0,0,0,.6);
-  border: 1px solid @outline_variant;
+  border: 0px solid @outline_variant;
   border-radius: 24px;
   margin: 16px;
   color: @on-surface;	
@@ -32,7 +32,7 @@
 }
 
 .floating-notifications.background .notification-row .notification-background .notification.critical {
-  border: 2px solid @urgent;
+  border: 0px solid @urgent;
 }
 
 .floating-notifications.background .notification-row .notification-background .notification .notification-content {
@@ -48,12 +48,12 @@
   border-radius: 8px;
   background-color: @notification;
   margin: 6px;
-  border: 1px solid transparent;
+  border: 0px solid transparent;
 }
 
 .floating-notifications.background .notification-row .notification-background .notification > *:last-child > * .notification-action:hover {
   background-color: @hover;
-  border: 1px solid @selected;
+  border: 0px solid @selected;
 }
 
 .floating-notifications.background .notification-row .notification-background .notification > *:last-child > * .notification-action:active {
@@ -79,7 +79,7 @@
   padding: 2px;
   border-radius: 6px;
   background-color: @notification;
-  border: 1px solid transparent;
+  border: 0px solid transparent;
 }
 
 .floating-notifications.background .notification-row .notification-background .close-button:hover {
