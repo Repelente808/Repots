@@ -1,6 +1,6 @@
 #! /bin/bash
 
-option=$(printf "󰸉  Wallpapers\n󰸉  Hyprlax (Parallax) Toggle\n󰞅  Emoji Picker\n󰨇  BTOP (System Monitor)\n  System Looks (Simplified)\n  Waybar Styles\n  System Customization" | rofi -dmenu -p " " -theme "~/.config/rofi/themes/rounded-gray-dark.rasi")
+option=$(printf "󰸉  Wallpapers\n󰞅  Emoji Picker\n󰨇  BTOP (System Monitor)\n  System Looks (Simplified)\n  Waybar Styles\n  System Customization" | rofi -dmenu -p " " -theme "~/.config/rofi/themes/rounded-gray-dark.rasi")
 
 case "$option" in
     "󰸉  Wallpapers")
@@ -8,9 +8,6 @@ case "$option" in
         ;;
     "󰞅  Emoji Picker")
         rofi -modi emoji -show emoji
-        ;;
-    "󰸉  Hyprlax (Parallax) Toggle")
-        bash $HOME/.config/scripts/hyprlaxtog.sh
         ;;
     "󰨇  BTOP (System Monitor)" )
         kitty btop
