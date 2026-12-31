@@ -2,7 +2,7 @@
   "layer": "top",
   "position": "left",
   "margin-left": 3,
-  "modules-left": ["clock","mpris","custom/weather"],
+  "modules-left": ["clock","custom/weather","mpris"],
   "modules-center": ["ext/workspaces"],
   "modules-right": ["tray", "custom/backlight-desktop", "battery", "network","custom/swaync", "custom/power"],
 

@@ -6,7 +6,7 @@
     "margin-right": 5,
     "margin-bottom": 5,
     
-  "modules-left": ["clock","mpris","custom/weather"],
+  "modules-left": ["clock","custom/weather","mpris"],
   "modules-center": ["ext/workspaces"],
   "modules-right": ["tray", "custom/backlight-desktop", "battery", "network","custom/swaync", "custom/power"],
 

@@ -5,7 +5,7 @@
     "margin-left": 5,
     "margin-right": 5,
     "height": 20,
-  "modules-left": ["clock","mpris","custom/weather"],
+  "modules-left": ["clock","custom/weather","mpris"],
   "modules-center": ["ext/workspaces"],
   "modules-right": ["tray", "custom/backlight-desktop", "pulseaudio#microphone", "pulseaudio", "battery", "network","custom/swaync", "custom/power"],
 
