@@ -35,12 +35,12 @@ button label {
 }
 
 button:hover label, button:focus label {
-    color: @inverse_surface;
+    color: @on_secondary;
     opacity: 1;
 }
 
 button:hover,button:focus {
-    background-color: @primary;
+    background-color: @secondary;
     background-size: 40%;
     animation: gradient_f 20s ease-in infinite;
     transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
