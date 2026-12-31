@@ -118,8 +118,6 @@ chmod +x "$HOME/.config/waybar/alternatives/RoundSquareFly/RoundSquareFly.sh"
 chmod +x "$HOME/.config/waybar/alternatives/OGStyle/ogstyle.sh"
 chmod +x "$HOME/.config/rofi/WaybarStyle.sh" 
 chmod +x "$HOME/.config/rofi/nowplaying/nowplaying.sh"
-mkdir ~/Wallpapers
-mkdir ~/Recordings
 clear
 
 echo -n "Want to install optional package? (you can see the list in the install.sh locally or in github, consider installing to have all apps of the keybinds) (y/n): "
