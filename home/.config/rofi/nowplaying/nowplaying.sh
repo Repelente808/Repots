@@ -136,14 +136,11 @@ selected_option=$(echo -e "$pre\n$toogle\n$next" | rofi -dmenu \
 case "$selected_option" in
     "$pre") 
         playerctl -p "$active_player" previous 
-        notify-send "$player_display_name Skipped" "\n<big>$song_title</big>\n$song_artist" --icon="$art_file"
         ;;
     "$toogle") 
-        playerctl -p "$active_player" play-pause 
-        notify-send "$player_display_name $notify_status" "\n<big>$song_title</big>\n$song_artist" --icon="$art_file"
+        playerctl -p "$active_player" play-pause
         ;;
     "$next")
         playerctl -p "$active_player" next      
-        notify-send "$player_display_name Skipped" "\n<big>$song_title</big>\n$song_artist" --icon="$art_file"
         ;;
 esac
