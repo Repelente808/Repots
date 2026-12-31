@@ -165,17 +165,16 @@ element normal.urgent {
     background-color:            @urgent;
     text-color:                  @foreground;
 }
-
-element normal.active {
-    background-color:            @active;
-    text-color:                  @foreground;
+element selected.normal,
+element selected.active {
+    background-color: @secondary;
 }
 
-element selected.normal {
-    background-color:            @selected;
-    text-color:                  @fg2;
+element-text selected.normal,
+element-text selected.active {
+    background-color: inherit;
+    color: @on-secondary;
 }
-
 element-icon {
     background-color:            transparent;
     text-color:                  inherit;
