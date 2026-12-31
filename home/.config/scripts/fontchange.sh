@@ -14,6 +14,7 @@ WAYBAR_CSS=(
     "$HOME/.config/waybar/alternatives/RoundFly/style.css"
     "$HOME/.config/waybar/alternatives/RoundSquareFly/style.css"
     "$HOME/.config/waybar/alternatives/FloatingTopCenter/style.css"
+    "$HOME/.config/waybar/alternatives/OGStyle/style.css"
 )
 
 SWAYNC_FILES=(
