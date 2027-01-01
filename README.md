@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="New Project" src="https://github.com/user-attachments/assets/b20b405d-eed7-4497-b428-339d7ebd67cc" />
+<img width="1920" height="1080" alt="Thumbnail" src="https://github.com/user-attachments/assets/359e984d-0b1d-4f03-bc7c-996decc4159c" />
 
 
 [Video Preview ](https://youtu.be/pCixawp8YvA)
