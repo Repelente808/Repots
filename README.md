@@ -3,11 +3,11 @@
 
 [Video Preview ](https://youtu.be/pCixawp8YvA)
 
-The Repo for my Hyprland/Mango dots, includes an script to automatically install everything!
+The Repo for my Hyprland dots, includes an script to automatically install everything!
 
 This dots isn't fully my creation, i grab a bunch of code of people and changed to apply matugen (yeah like a material you based on your wallpaper) and adjusted to my likings, the codes i remember ill put in the end with some links.
 
-Only avaiable for Arch-based distros using hyprland/Mango, can be installed in other distros, but you'll need to download manually each app.
+Only avaiable for Arch-based distros using hyprland, can be installed in other distros, but you'll need to download manually each app.
 
 there's a preview tab with more images of the desktop, take a look! 
 
